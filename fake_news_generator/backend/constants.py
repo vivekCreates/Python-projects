@@ -1,4 +1,3 @@
-import random
 subjects = [
     "Local man", "Local woman", "Government officials", "Scientists", "Researchers",
     "Famous YouTuber", "Social media influencer", "Tech CEO", "Startup founder",
@@ -62,12 +61,7 @@ objects = [
     "emotion tracking app", "virtual time travel simulation"
 ]
 
-random_subject = int(random.randint(0,len(subjects)-1))
-random_actions = int(random.randint(0,len(actions)-1))
-random_objects = int(random.randint(0,len(objects)-1))
-
-news  =  f"{subjects[random_subject]} {actions[random_actions]} {objects[random_objects]}"
 
 
-print("News: ",news)
+# print("News: ",news)
 
